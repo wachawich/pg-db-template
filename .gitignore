@@ -1,0 +1,16 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Postgres data volume (from docker-compose)
+/databasepg/
+
+# OS
+.DS_Store
+Thumbs.db
